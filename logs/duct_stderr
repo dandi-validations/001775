@@ -1,0 +1,117 @@
+[INFO] Making sure inputs are available (this may take some time) 
+[INFO] == Command start (output follows) ===== 
+INFO:    squashfuse not found, will not be able to mount SIF or other squashfs files
+INFO:    fuse2fs not found, will not be able to mount EXT3 filesystems
+INFO:    gocryptfs not found, will not be able to use gocryptfs
+INFO:    Converting SIF file to temporary sandbox...
+2026-12-13 06:50:41,765 [    INFO] Validating 85 files
+2026-12-13 06:50:55,569 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:50:55,679 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:50:55,675 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:50:56,026 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:50:56,031 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:50:56,300 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:50:56,571 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:50:56,587 [ WARNING] Failed to retrieve NWB Inspector version due to HTTPError: 500 Server Error: Internal Server Error for url: https://rig.mit.edu/et/projects/NeurodataWithoutBorders/nwbinspector
+2026-12-13 06:50:58,489 [    INFO] [1/85] sub-UT06/sub-UT06_ses-Day5_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:50:58,529 [    INFO] [2/85] sub-UT06/sub-UT06_ses-Day18_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:50:58,557 [    INFO] [3/85] sub-UT06/sub-UT06_ses-Day8_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:50:59,133 [    INFO] [4/85] sub-UT06/sub-UT06_ses-Day3_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:50:59,301 [    INFO] [5/85] sub-UT06/sub-UT06_ses-Day1_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:50:59,390 [    INFO] [6/85] sub-UT06/sub-UT06_ses-Day9_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:50:59,512 [    INFO] [7/85] sub-UT06/sub-UT06_ses-Day22_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:50:59,779 [    INFO] [8/85] sub-UT06/sub-UT06_ses-Day10_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:04,343 [    INFO] [9/85] sub-UT06/sub-UT06_ses-Day11_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:04,754 [    INFO] [10/85] sub-UT06/sub-UT06_ses-Day7_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:04,912 [    INFO] [11/85] sub-UT06/sub-UT06_ses-Day19_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:05,314 [    INFO] [12/85] sub-UT06/sub-UT06_ses-Day4_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:05,506 [    INFO] [13/85] sub-UT06/sub-UT06_ses-Day15_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:05,658 [    INFO] [14/85] sub-UT06/sub-UT06_ses-Day12_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:05,675 [    INFO] [15/85] sub-UT06/sub-UT06_ses-Day27_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:05,728 [    INFO] [16/85] sub-UT06/sub-UT06_ses-Day17_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:10,220 [    INFO] [17/85] sub-UT06/sub-UT06_ses-Day16_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:10,665 [    INFO] [18/85] sub-UT06/sub-UT06_ses-Day20_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:10,814 [    INFO] [19/85] sub-UT06/sub-UT06_ses-Day23_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:11,023 [    INFO] [20/85] sub-UT08/sub-UT08_ses-Day4-AS-DNMP_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:11,360 [    INFO] [21/85] sub-UT06/sub-UT06_ses-Day21_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:11,622 [    INFO] [22/85] sub-UT06/sub-UT06_ses-Day24_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:12,038 [    INFO] [23/85] sub-UT06/sub-UT06_ses-Day2_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:12,107 [    INFO] [24/85] sub-UT06/sub-UT06_ses-Day26_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:15,985 [    INFO] [25/85] sub-UT08/sub-UT08_ses-Day5-NS-DNMP_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:16,471 [    INFO] [26/85] sub-Hisa/sub-Hisa_ses-Day1_ecephys.nwb: 7 issues
+2026-12-13 06:51:16,680 [    INFO] [27/85] sub-UT08/sub-UT08_ses-Day1-Flavor_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:16,947 [    INFO] [28/85] sub-UT08/sub-UT08_ses-Day7-Flavor_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:17,132 [    INFO] [29/85] sub-Hisa/sub-Hisa_ses-Day3_ecephys.nwb: 7 issues
+2026-12-13 06:51:17,365 [    INFO] [30/85] sub-UT08/sub-UT08_ses-Day6-Flavor_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:18,389 [    INFO] [31/85] sub-UT08/sub-UT08_ses-Day2-Flavor_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:18,659 [    INFO] [32/85] sub-UT08/sub-UT08_ses-Day4-Flavor_behavior+ecephys.nwb: 1 issue
+2026-12-13 06:51:20,942 [    INFO] [33/85] sub-Hisa/sub-Hisa_ses-Day4_ecephys.nwb: 5 issues
+2026-12-13 06:51:21,991 [    INFO] [34/85] sub-Hisa/sub-Hisa_ses-Day5_ecephys.nwb: 7 issues
+2026-12-13 06:51:22,170 [    INFO] [35/85] sub-Hisa/sub-Hisa_ses-Day6_ecephys.nwb: 7 issues
+2026-12-13 06:51:22,530 [    INFO] [36/85] sub-Hisa/sub-Hisa_ses-Day2_ecephys.nwb: 5 issues
+2026-12-13 06:51:24,098 [    INFO] [37/85] sub-UT13/sub-UT13_ses-Good-Run-20230927_obj-9tq3w6_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:25,773 [    INFO] [38/85] sub-UT13/sub-UT13_ses-Good-Run-20230928_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:26,116 [    INFO] [39/85] sub-UT13/sub-UT13_ses-Good-Run-20230927_obj-w5i561_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:26,518 [    INFO] [40/85] sub-UT13/sub-UT13_ses-Good-Run-20230916_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:28,646 [    INFO] [41/85] sub-UT13/sub-UT13_ses-Good-Run-20230926_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:28,992 [    INFO] [42/85] sub-UT13/sub-UT13_ses-REM-Sleep-20230925_obj-943cfu_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:29,114 [    INFO] [43/85] sub-UT13/sub-UT13_ses-REM-Sleep-20230925_obj-a63bsk_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:29,771 [    INFO] [44/85] sub-UT13/sub-UT13_ses-Good-Run-20230918_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:31,178 [    INFO] [45/85] sub-UT13/sub-UT13_ses-REM-Sleep-20230914_obj-luzccf_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:32,553 [    INFO] [46/85] sub-UT13/sub-UT13_ses-Good-Run-20230920_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:33,271 [    INFO] [47/85] sub-UT13/sub-UT13_ses-REM-Sleep-20230919_obj-1dgwp9v_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:34,261 [    INFO] [48/85] sub-UT13/sub-UT13_ses-REM-Sleep-20230915_obj-gjkr45_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:35,958 [    INFO] [49/85] sub-UT15/sub-UT15_ses-Day4_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:35,994 [    INFO] [50/85] sub-UT13/sub-UT13_ses-REM-Sleep-20230914_obj-ewjl6e_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:36,558 [    INFO] [51/85] sub-UT13/sub-UT13_ses-REM-Sleep-20230915_obj-bsfn8u_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:37,273 [    INFO] [52/85] sub-UT13/sub-UT13_ses-REM-Sleep-20230919_obj-17rxuyx_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:37,625 [    INFO] [53/85] sub-UT15/sub-UT15_ses-Day8_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:39,084 [    INFO] [54/85] sub-UT15/sub-UT15_ses-Day12_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:39,743 [    INFO] [55/85] sub-UT15/sub-UT15_ses-Day13_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:40,605 [    INFO] [56/85] sub-UT15/sub-UT15_ses-Day14_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:42,008 [    INFO] [57/85] sub-UT15/sub-UT15_ses-Day10_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:42,737 [    INFO] [58/85] sub-UT15/sub-UT15_ses-Day7_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:43,663 [    INFO] [59/85] sub-UT15/sub-UT15_ses-Day6_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:43,930 [    INFO] [60/85] sub-UT15/sub-UT15_ses-Day9_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:44,342 [    INFO] [61/85] sub-UT15/sub-UT15_ses-Day11_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:45,119 [    INFO] [62/85] sub-UT15/sub-UT15_ses-Day2_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:46,045 [    INFO] [63/85] sub-UT15/sub-UT15_ses-Day15_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:46,471 [    INFO] [64/85] sub-UT15/sub-UT15_ses-Day5_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:47,774 [    INFO] [65/85] sub-UT15/sub-UT15_ses-Day3_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:49,083 [    INFO] [66/85] sub-UT15/sub-UT15_ses-Day16_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:50,375 [    INFO] [67/85] sub-UT14/sub-UT14_ses-Day5_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:50,412 [    INFO] [68/85] sub-UT14/sub-UT14_ses-Day6_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:50,832 [    INFO] [69/85] sub-UT14/sub-UT14_ses-Day18_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:51,946 [    INFO] [70/85] sub-UT14/sub-UT14_ses-Day4_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:52,284 [    INFO] [71/85] sub-UT14/sub-UT14_ses-Day15_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:52,823 [    INFO] [72/85] sub-UT14/sub-UT14_ses-Day16_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:54,237 [    INFO] [73/85] sub-UT14/sub-UT14_ses-Day17_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:56,322 [    INFO] [74/85] sub-UT14/sub-UT14_ses-Day12_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:56,774 [    INFO] [75/85] sub-UT14/sub-UT14_ses-Day9_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:57,229 [    INFO] [76/85] sub-UT14/sub-UT14_ses-Day8_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:57,837 [    INFO] [77/85] sub-UT14/sub-UT14_ses-Day7_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:57,972 [    INFO] [78/85] sub-UT14/sub-UT14_ses-Day22_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:59,413 [    INFO] [79/85] sub-UT14/sub-UT14_ses-Day14_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:51:59,917 [    INFO] [80/85] sub-UT14/sub-UT14_ses-Day19_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:52:00,893 [    INFO] [81/85] sub-UT14/sub-UT14_ses-Day11_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:52:02,532 [    INFO] [82/85] sub-UT14/sub-UT14_ses-Day3_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:52:02,752 [    INFO] [83/85] sub-UT14/sub-UT14_ses-Day13_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:52:02,900 [    INFO] [84/85] sub-UT14/sub-UT14_ses-Day21_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:52:03,889 [    INFO] [85/85] sub-UT14/sub-UT14_ses-Day10_behavior+ecephys.nwb: 2 issues
+2026-12-13 06:52:05,044 [    INFO] Validation output written to ./intermediate/validation.jsonl
+
+--- Validation Summary ---
+Total issues: 253
+By severity:
+  WARNING: 168
+  INFO: 85
+By validator:
+  nwbinspector: 168
+  dandi: 85
+By standard:
+  N/A: 168
+  DANDI-LAYOUT: 85
+2026-12-13 06:52:05,045 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.50.39Z-4144.log
+2026-12-13 06:52:05,790 [    INFO] Logs saved in /home/runner/.local/state/dandi-cli/log/2026.12.13-06.52.05Z-24052.log
+INFO:    Cleaning up image...
+[INFO] == Command exit (modification check follows) ===== 
